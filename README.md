@@ -29,11 +29,7 @@ My research interests lie in **AI Security** and **Embodied Intelligence**.
 
 ### The Shape of Ownership: Verifying LLM Provenance through Semantic Structures
 
-**Zhongrui Sun**<sup>*</sup>, Jiahao Chen<sup>*</sup>, Oubo Ma, Yuwen Pu<sup>†</sup>, Zhou Feng, Haibo Hu, Shouling Ji
-
 *The 41st AAAI Conference on Artificial Intelligence* (**AAAI 2027**)
-
-<sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author
 
 <a href="https://arxiv.org/abs/2609.02553">
   <img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" />
