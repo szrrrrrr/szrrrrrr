@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:6366F1&height=220&section=header&text=Zhongrui%20Sun&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Security%20%7C%20Embodied%20Intelligence&descAlignY=58&descSize=20" />
 
 <a href="https://github.com/szrrrrrr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Zhongrui+Sun.;Welcome+to+my+GitHub!;AI+Security+%26+Embodied+Intelligence." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Zhongrui+Sun.;Welcome+to+my+GitHub!" />
 </a>
 
 <br>
