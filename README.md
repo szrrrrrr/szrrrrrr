@@ -27,15 +27,21 @@ My research interests lie in **AI Security** and **Embodied Intelligence**.
 
 ## 📚 Selected Publications
 
-### PROSE
+### The Shape of Ownership: Verifying LLM Provenance through Semantic Structures
 
-**AAAI 2027** · The 41st AAAI Conference on Artificial Intelligence
+**Zhongrui Sun**<sup>*</sup>, Jiahao Chen<sup>*</sup>, Oubo Ma, Yuwen Pu<sup>†</sup>, Zhou Feng, Haibo Hu, Shouling Ji
 
+*The 41st AAAI Conference on Artificial Intelligence* (**AAAI 2027**)
+
+<sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author
+
+<a href="https://arxiv.org/abs/2609.02553">
+  <img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" />
+</a>
 <a href="https://github.com/szrrrrrr/PROSE">
-  <img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </a>
 <img src="https://img.shields.io/badge/AAAI-2027-2563EB?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Accepted-238636?style=flat-square" />
 
 <br>
 <br>
@@ -44,11 +50,20 @@ My research interests lie in **AI Security** and **Embodied Intelligence**.
 
 I am always open to research discussions and academic collaborations.
 
+<a href="mailto:1215457093@qq.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-2563EB?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+
+<br>
+<br>
+
 <div align="center">
 
-<a href="https://github.com/szrrrrrr">
-  <img src="https://img.shields.io/badge/GitHub-szrrrrrr-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/szrrrrrr/szrrrrrr/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/szrrrrrr/szrrrrrr/output/github-snake.svg" />
+  <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/szrrrrrr/szrrrrrr/output/github-snake.svg" />
+</picture>
 
 </div>
 
