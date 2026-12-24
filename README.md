@@ -40,32 +40,6 @@ My research interests lie in **AI Security** and **Embodied Intelligence**.
 <br>
 <br>
 
-## 🛠️ Tools & Technologies
-
-<div align="center">
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cpp,bash&theme=dark" />
-
-<br>
-<br>
-
-**Artificial Intelligence**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" />
-
-<br>
-<br>
-
-**Development & Research**
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,docker,latex&theme=dark" />
-
-</div>
-
-<br>
-
 ## 🤝 Let's Connect
 
 I am always open to research discussions and academic collaborations.
